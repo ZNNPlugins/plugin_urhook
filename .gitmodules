@@ -1,0 +1,3 @@
+[submodule "src/external/urhook/src"]
+	path = src/external/urhook/src
+	url = https://github.com/SMlc666/urhook.git
