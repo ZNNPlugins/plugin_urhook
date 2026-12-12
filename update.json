@@ -1,0 +1,11 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_urhook/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_urhook/releases/download/v0.1.0/libinline_urhook-arm64-v8a.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_urhook/releases/download/v0.1.0/libplt_urhook-arm64-v8a.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
